@@ -1,4 +1,6 @@
-* 4325356 (HEAD -> main) chore: 提交运行结果（图表、汇总表、日志）
+* cd3bb41 (HEAD -> main) config: 添加示例配置 config.example.yaml
+* 9ee1b59 (tag: v1.0, origin/main) docs: 导出提交历史 GIT_HISTORY.md
+* 4325356 chore: 提交运行结果（图表、汇总表、日志）
 *   f108ec3 Merge branch 'feature/summary-table'
 |\  
 | * 9deb4b5 (feature/summary-table) feat: 新增清洗统计汇总表 summary.csv，便于复核清洗结果
