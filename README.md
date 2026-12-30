@@ -38,9 +38,9 @@ aigov/
 │   ├── raw/cnki_ai_governance.txt    # 原始题录
 │   ├── sample/sample_refworks.txt    # 已知答案小样本（用于验证）
 │   └── DATA.md                       # 数据说明
-├── results/                  # 运行结果（由代码生成，不入库）
+├── results/                  # 运行结果
 │   ├── figures/              # 3 张 PNG 图
-│   ├── tables/               # 3 张 CSV 汇总表
+│   ├── tables/               # 4 张 CSV 汇总表
 │   └── run.log               # 分析报告日志
 └── docs/
     ├── AI_USAGE.md           # AI 使用记录
@@ -101,6 +101,7 @@ python -m aigov run --config config.yaml
 | `results/tables/keyword_frequency.csv` | 关键词词频汇总表 |
 | `results/tables/yearly_trend.csv` | 年度发文量汇总表 |
 | `results/tables/co_occurrence_pairs.csv` | 关键词共现对汇总表 |
+| `results/tables/summary.csv` | 清洗统计汇总表 |
 | `results/run.log` | 分析报告（控制台同款） |
 
 ## 7. 主要结果展示
