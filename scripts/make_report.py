@@ -6,8 +6,22 @@
 from pathlib import Path
 
 from fpdf import FPDF
+from matplotlib import font_manager
 
-FONT = "C:/Windows/Fonts/simhei.ttf"  # 黑体（Windows 自带）
+
+def _find_chinese_font() -> str:
+    """通过 matplotlib 查找系统中文字体，避免硬编码字体绝对路径。"""
+    for name in ("SimHei", "Microsoft YaHei", "SimSun", "KaiTi"):
+        try:
+            path = font_manager.findfont(name, fallback_to_default=False)
+        except Exception:
+            continue
+        if path.endswith(".ttf"):
+            return path
+    raise FileNotFoundError("未找到可用的中文字体（SimHei / 微软雅黑 / 宋体）")
+
+
+FONT = _find_chinese_font()
 OUT = Path(__file__).resolve().parent.parent / "docs" / "report.pdf"
 
 pdf = FPDF()

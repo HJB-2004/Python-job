@@ -2,16 +2,16 @@
 # 使用时复制为 config.yaml 再按需修改；真实配置中不要写密钥/账号。
 
 input:
-  # 题录文件路径（相对项目根目录）
+  # 题录文件路径（相对项目根目录），格式为知网导出的 RefWorks
   file: data/raw/cnki_ai_governance.txt
-  # 题录格式：目前支持 refworks（知网导出）
-  format: refworks
 
 output:
-  # 结果输出根目录
-  dir: results
+  # 图表输出目录
   figures: results/figures
+  # 汇总表输出目录
   tables: results/tables
+  # 分析报告日志
+  log: results/run.log
 
 filter:
   # 只保留这些文献类型（排除报纸新闻等非学术文献）
