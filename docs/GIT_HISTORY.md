@@ -1,5 +1,9 @@
-* cd3bb41 (HEAD -> main) config: 添加示例配置 config.example.yaml
-* 9ee1b59 (tag: v1.0, origin/main) docs: 导出提交历史 GIT_HISTORY.md
+* bbc4272 (HEAD -> main) chore: 更新报告与运行结果
+* 6576f41 docs: 修正 README 结果说明（4 张 CSV、results 已入库）
+* 95cd245 fix: 去除硬编码字体路径、对齐配置文件与代码、补充 fpdf2 依赖
+* 4bc1f3b (tag: v1.0, origin/main) docs: 更新提交历史 GIT_HISTORY.md
+* cd3bb41 config: 添加示例配置 config.example.yaml
+* 9ee1b59 docs: 导出提交历史 GIT_HISTORY.md
 * 4325356 chore: 提交运行结果（图表、汇总表、日志）
 *   f108ec3 Merge branch 'feature/summary-table'
 |\  
