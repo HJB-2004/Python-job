@@ -1,0 +1,46 @@
+RT Journal Article
+SR 1
+A1 张三
+T1 人工智能治理
+JF 示例期刊
+YR 2020
+K1 人工智能;治理
+
+RT Journal Article
+SR 2
+A1 李四
+T1 人工智能治理。
+JF 示例期刊
+YR 2020
+K1 人工智能;治理
+
+RT Journal Article
+SR 3
+A1 王五
+T1 生成式人工智能的风险
+JF 示例期刊
+YR 2023
+K1 生成式人工智能；风险
+
+RT Journal Article
+SR 4
+A1 赵六
+T1 数据治理与算法备案
+JF 示例期刊
+YR 2024
+K1 数据治理; 算法备案
+
+RT Journal Article
+SR 5
+A1 钱七
+T1 伦理与治理
+JF 示例期刊
+YR 2024
+K1 ＡＩ伦理;治理;治理
+
+RT Journal Article
+SR 6
+A1 孙八
+T1 算法备案制度
+JF 示例期刊
+YR 2025
