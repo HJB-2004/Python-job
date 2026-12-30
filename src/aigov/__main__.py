@@ -153,6 +153,19 @@ def run(config_path: str | Path) -> int:
         ["词A", "词B", "共现次数"],
         [(a, b, n) for (a, b), n in pairs],
     )
+    write_csv(
+        out_tables / "summary.csv",
+        ["指标", "数值"],
+        [
+            ("原始条数", result.total_raw),
+            ("排除类型条数", result.removed_by_type),
+            ("去重删除条数", result.removed_duplicates),
+            ("剩余条数", len(result.records)),
+            ("缺关键词条数", result.missing_keywords),
+            ("关键词总条数", result.keyword_entries),
+            ("停用词", "、".join(stopwords) if stopwords else "（无）"),
+        ],
+    )
 
     # 6. 报告日志
     report = _build_report(
