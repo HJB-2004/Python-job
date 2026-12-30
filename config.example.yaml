@@ -1,0 +1,30 @@
+# aigov 示例配置：知网题录 -> 清洗 -> 分析 -> 图表与汇总结果输出
+# 使用时复制为 config.yaml 再按需修改；真实配置中不要写密钥/账号。
+
+input:
+  # 题录文件路径（相对项目根目录）
+  file: data/raw/cnki_ai_governance.txt
+  # 题录格式：目前支持 refworks（知网导出）
+  format: refworks
+
+output:
+  # 结果输出根目录
+  dir: results
+  figures: results/figures
+  tables: results/tables
+
+filter:
+  # 只保留这些文献类型（排除报纸新闻等非学术文献）
+  include_types:
+    - Journal Article
+
+analysis:
+  # 关键词词频统计显示前 N 个
+  top_n: 20
+  # 共现分析中，关键词至少出现多少次才纳入
+  min_keyword_freq: 3
+  # 停用词：在关键词图和共现分析中排除的词（通常是检索主题词，避免其“霸榜”）
+  stopwords:
+    - 人工智能
+  # 随机种子（保证涉及随机过程时可复现）
+  seed: 42
