@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# 本地配置（可能含个人路径），示例配置 config.example.yaml 会入库
+config.yaml
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
